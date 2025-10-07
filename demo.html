@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice 10 - Demo Credentials</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #001BB7 0%, #0046FF 100%);
+            color: white;
+            padding: 2rem;
+            margin: 0;
+        }
+        .demo-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 2rem;
+            max-width: 600px;
+            margin: 2rem auto;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .credential {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        .btn {
+            background: #FF8040;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0.5rem;
+        }
+        .btn:hover {
+            background: #e06930;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-card">
+        <h1>🚀 Practice 10 - Secure Login System</h1>
+        <p>Welcome to the fixed and working Practice 10! The system now uses SQLite database for easy setup.</p>
+        
+        <h2>📋 Demo Login Credentials:</h2>
+        
+        <div class="credential">
+            <strong>Admin Account:</strong><br>
+            Username: <code>admin</code><br>
+            Password: <code>admin123</code><br>
+            Role: Administrator
+        </div>
+        
+        <div class="credential">
+            <strong>User Account 1:</strong><br>
+            Username: <code>user1</code><br>
+            Password: <code>user123</code><br>
+            Role: Regular User
+        </div>
+        
+        <div class="credential">
+            <strong>Test Account:</strong><br>
+            Username: <code>testuser</code><br>
+            Password: <code>test123</code><br>
+            Role: Regular User
+        </div>
+        
+        <h2>✨ Features Fixed:</h2>
+        <ul>
+            <li>✅ Converted from MySQL to SQLite (no server setup required)</li>
+            <li>✅ Fixed database connection issues</li>
+            <li>✅ Updated all PHP files to use new configuration</li>
+            <li>✅ Added demo user accounts</li>
+            <li>✅ Secure password hashing</li>
+            <li>✅ Session management</li>
+            <li>✅ Login attempt tracking</li>
+            <li>✅ Account lockout protection</li>
+        </ul>
+        
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="index.php" class="btn">🏠 Go to Main Page</a>
+            <a href="login.php" class="btn">🔑 Direct Login</a>
+            <a href="register.php" class="btn">📝 Register New User</a>
+        </div>
+    </div>
+</body>
+</html>
